@@ -50,7 +50,7 @@ Implements semantic similarity search using sentence transformers:
 **Usage:**
 ```bash
 cd TASK_C
-python mvp_embedding_search.py
+python mvp_embedding_search.py --pdf test.pdf --query "What was the fox doing ?" --top_k 3
 ```
 
 ## Setup
